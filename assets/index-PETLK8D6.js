@@ -108,7 +108,8 @@ vec4 fw=modelMatrix*vec4(transformed,1.);vFloor=fw.xz;vFloorY=fw.y;vStrip=strip;
    }`).replace("#include <map_fragment>",`#include <map_fragment>
     kind=texture2D(kinds,vMapUv).rgb;
     float px=max(fwidth(vFloor.x),fwidth(vFloor.y));
-    float fine=vnoise(vFloor*7.)*.5+vnoise(vFloor*19.)*.3+vnoise(vFloor*1.7)*.4;
+    // The 7 and 19 per metre octaves fade to their mean once a pixel spans half a cell (px = footprint in m), so slopes seen at a grazing angle don't alias into a crawling lattice.
+    float fine=mix(.5,vnoise(vFloor*7.),1.-smoothstep(.035,.07,px))*.5+mix(.5,vnoise(vFloor*19.),1.-smoothstep(.013,.026,px))*.3+vnoise(vFloor*1.7)*.4;
     float lawn=1.-max(kind.r,max(kind.g,kind.b));
     float green=smoothstep(.015,.06,diffuseColor.g-max(diffuseColor.r,diffuseColor.b)*.92);
     ${P1?`// Weatherglass: the ground between the blades sits at 40–74% of the blade colour, with soft
@@ -124,7 +125,7 @@ vec4 fw=modelMatrix*vec4(transformed,1.);vFloor=fw.xz;vFloorY=fw.y;vStrip=strip;
     // Short, wind-combed flecks over the existing broad green patches.
     vec2 comb=vec2(dot(vFloor,vec2(.8,.6)),dot(vFloor,vec2(-.6,.8)));
     float blade=vnoise(comb*vec2(24.,5.)+edgeNoise*2.)-.5;
-    float turf=green*lawn*(1.-smoothstep(.012,.042,px));
+    float turf=green*lawn*(1.-smoothstep(.008,.02,px)); // 24 per metre fleck: gone before a pixel spans half its 4 cm wave
     diffuseColor.rgb+=diffuseColor.rgb*vec3(.30,.22,.11)*blade*turf;
     float gravel=smoothstep(.35,.65,kind.r+(edgeNoise-.5)*.55);
     float g1=vnoise(vFloor*38.),g2=vnoise(vFloor*61.+4.);
