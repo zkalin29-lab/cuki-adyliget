@@ -9,7 +9,7 @@ button{font:inherit;color:inherit}
 #ujpest-hud header{top:16px}#ujpest-hud footer{bottom:16px;font-size:12px}
 #ujpest-hud button{background:none;border:none;cursor:pointer;padding:0}
 kbd{font:650 12px system-ui;letter-spacing:1px;color:#3a2418;background:#fff8e4;padding:3px 6px;border-radius:5px}
-#goal{color:#ffd9a0}
+#goal{color:#ffd9a0}#sniffs{color:#ffe7a6;white-space:nowrap}
 #park-link{color:#fff9df;text-underline-offset:3px;padding-left:12px;border-left:1px solid #fff4}
 #toast{position:fixed;top:72px;left:0;right:0;margin:auto;width:fit-content;max-width:min(560px,90vw);padding:10px 18px;border-radius:22px;background:#fff7df;color:#57382b;box-shadow:0 4px 16px #2c260f33;opacity:0;transition:.3s;pointer-events:none;text-align:center}
 #toast.on{opacity:1}
@@ -17,13 +17,13 @@ kbd{font:650 12px system-ui;letter-spacing:1px;color:#3a2418;background:#fff8e4;
 @media(max-width:640px){#ujpest-hud header,#ujpest-hud footer{font-size:11px;gap:6px;left:5px}
 /* The line is wider than a phone: it wraps, and leaves the right edge to the round buttons. */
 #ujpest-hud header{flex-wrap:wrap;row-gap:2px;top:8px;max-width:calc(100vw - 62px);box-sizing:border-box}#ujpest-hud header>*{white-space:nowrap}#park-link{padding-left:0;border-left:0}#credit{left:8px;text-align:right}}
-</style>  <script type="module" crossorigin src="./assets/index-kVXP-z4Y.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/dog-Bv3SoPWB.js">
+</style>  <script type="module" crossorigin src="./assets/index-D3wimV8Q.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/dog-3CvMElQD.js">
   <link rel="stylesheet" crossorigin href="./assets/index-DqCNevwW.css">
 </head>
 <body>
-<div id="ujpest-hud"><header><span id="place">Adyliget</span><span id="goal">Find ZuZu in Adyliget park</span><a id="park-link" href="https://zkalin29-lab.github.io/dachshund-park-demo/" target="_blank" rel="noopener" title="Open Tutu's Dachshund Park, the Újpest walk">Tutu's Dachshund Park ↗</a></header>
+<div id="ujpest-hud"><header><span id="place">Adyliget</span><span id="goal">Find ZuZu in Adyliget park</span><span id="sniffs" title="Scents found on the way to the park"></span><a id="park-link" href="https://zkalin29-lab.github.io/dachshund-park-demo/" target="_blank" rel="noopener" title="Open Tutu's Dachshund Park, the Újpest walk">Tutu's Dachshund Park ↗</a></header>
 <div id="toast" role="status"></div>
-<footer><span><kbd>WASD</kbd> or click</span><span><kbd>Space</kbd> Sprint</span><span title="Or hold the middle mouse button and drag"><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="follow" type="button"><kbd>F</kbd> <span>Follow scent</span></button><button id="map-button" type="button"><kbd>M</kbd> Map</button><button id="roll" type="button" hidden><kbd>R</kbd> Roll</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<footer><span><kbd>WASD</kbd> or click</span><span><kbd>Space</kbd> Sprint</span><span title="Or hold the middle mouse button and drag"><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="follow" type="button"><kbd>F</kbd> <span>Follow scent</span></button><button id="map-button" type="button"><kbd>M</kbd> Map</button><button id="roll" type="button" hidden><kbd>R</kbd> Roll</button><button id="photo-button" type="button"><kbd>P</kbd> Photo</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
 <span id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Elevation: Terrain Tiles (SRTM, EU-DEM)</a></span></div>
 <div id="veil" class="on">Loading Adyliget…</div></body></html>
