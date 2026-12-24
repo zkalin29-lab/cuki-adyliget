@@ -1,4 +1,4 @@
-import{I as J,i as O,h as Q,g as F,C as H,B as X,S as ee,au as q,c as te,aH as oe,x as ae,y as se,af as ne,cN as re,O as N,Y as U,cj as K,t as W}from"./dog-CvzXc3NV.js";import{j as ie,t as ce,u as Z,v as pe,w as fe,b as de}from"./index-DREgZ8H4.js";const ue={pigeon:1.4,sparrow:1.8,crow:1.4,drake:1.4,hen:1.4},he=`
+import{I as J,i as O,h as Q,g as F,C as H,B as X,S as ee,au as q,c as te,aH as oe,x as ae,y as se,af as ne,cN as re,O as N,Y as U,cj as K,t as W}from"./dog-CvzXc3NV.js";import{j as ie,t as ce,u as Z,v as pe,w as fe,b as de}from"./index-CjboO4vN.js";const ue={pigeon:1.4,sparrow:1.8,crow:1.4,drake:1.4,hen:1.4},he=`
 attribute float aPart;attribute float aMix;uniform float uFolded;attribute vec4 iPose1;attribute vec4 iPose2;
 uniform vec3 uBodyP;uniform vec3 uHeadP;uniform vec3 uWingP;uniform vec3 uLegP;
 vec3 rx(vec3 v,float a){float c=cos(a),s=sin(a);return vec3(v.x,v.y*c-v.z*s,v.y*s+v.z*c);}
