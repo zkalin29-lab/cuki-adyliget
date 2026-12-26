@@ -1,0 +1,1 @@
+import{L as n}from"./phone-D43N76CB.js";import{B as t,c as e,r as m,w as p}from"./walk-home-D6gx5p72.js";import"./index-BHPGPkeI.js";async function k(s,a){const i=t&&await e(s);return i&&a()?m(s,i,{act:(...o)=>p(i,...o),asleep:n("Shh, Cuki is asleep…","Csss, Cuki alszik…")}):null}export{k as cukiOpening};
