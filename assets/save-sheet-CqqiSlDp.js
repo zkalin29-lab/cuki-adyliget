@@ -1,4 +1,4 @@
-import{o as M,d as C,L as e,cc as O,cd as z,ce as w,cf as S,bz as $,l as E,cg as B,ch as K,g as A,ci as L,cj as I,ck as N,cl as U,cm as V}from"./assets-DhmDaEwL.js";import{F as h}from"./index-CVHEUM7_.js";const D=`
+import{o as M,d as C,L as e,cc as O,cd as z,ce as w,cf as S,bz as $,l as E,cg as B,ch as K,g as A,ci as L,cj as I,ck as N,cl as U,cm as V}from"./assets-DhmDaEwL.js";import{F as h}from"./index-tNbG1tlo.js";const D=`
 #saves{position:fixed;inset:0;z-index:14;display:flex;align-items:flex-end;justify-content:center;background:color-mix(in srgb,var(--ink) 55%,transparent);color:var(--ink);font:500 17px/1.4 ${h}}
 #saves[hidden]{display:none}
 #saves .sheet{box-sizing:border-box;width:100%;max-height:92dvh;overflow:auto;background:var(--paper);padding:22px max(24px,var(--edge-r)) calc(22px + var(--foot)) max(24px,var(--edge))}
