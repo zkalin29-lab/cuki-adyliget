@@ -11,5 +11,6 @@ This repository holds only the built page; it is rebuilt and replaced on each re
 ## Credits
 
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+- Trees: positions and heights derived from [Canopy Height Maps v2](https://registry.opendata.aws/dataforgood-fb-forestsv2/), Meta and World Resources Institute, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Elevation: [Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) (SRTM, EU-DEM).
 - Built with [three.js](https://threejs.org) (MIT).
