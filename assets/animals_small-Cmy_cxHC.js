@@ -1,4 +1,4 @@
-import{b as Y,Y as K}from"./amstaff-C0sqhme3.js";import{aC as N,a8 as G,M as Z,V as q,k as O,aA as J,F as Q,ab as W,a1 as A,G as X,aj as $,ac as tt,m as et,aF as at,e as I}from"./assets-DZGLK2kL.js";import{H as ot}from"./adyliget-B3Fee432.js";const st={cat:1.4,hedgehog:1.5,rat:1.6,mouse:1.9},it=`
+import{b as Y,Y as K}from"./amstaff-C0sqhme3.js";import{aC as N,a8 as G,M as Z,V as q,k as O,aA as J,F as Q,ab as W,a1 as A,G as X,aj as $,ac as tt,m as et,aF as at,e as I}from"./assets-DZGLK2kL.js";import{H as ot}from"./adyliget-WuATBGDM.js";const st={cat:1.4,hedgehog:1.5,rat:1.6,mouse:1.9},it=`
 attribute float aPart;attribute float aMix;attribute vec4 iPose1;attribute vec4 iPose2;attribute vec4 iPose3;
 uniform vec3 uBodyP;uniform vec3 uHeadP;uniform vec3 uTailP;uniform vec3 uLegF;uniform vec3 uLegB;
 vec3 rx(vec3 v,float a){float c=cos(a),s=sin(a);return vec3(v.x,v.y*c-v.z*s,v.y*s+v.z*c);}
