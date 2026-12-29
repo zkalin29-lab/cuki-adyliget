@@ -1,4 +1,4 @@
-import{o as C,d as M,L as e,ch as O,ci as z,cj as w,ck as S,bC as $,l as E,cl as B,cm as K,g as A,cn as I,co as L,cp as N,cq as U,cr as V}from"./assets-BKpWE4QN.js";import{F as h}from"./index-CCVy8bJz.js";const D=`
+import{o as C,d as M,L as e,ch as O,ci as z,cj as w,ck as S,bC as $,l as E,cl as B,cm as K,g as A,cn as I,co as L,cp as N,cq as U,cr as V}from"./assets-BKpWE4QN.js";import{F as h}from"./index-9klfvQxC.js";const D=`
 #saves{position:fixed;inset:0;z-index:14;display:flex;align-items:flex-end;justify-content:center;background:color-mix(in srgb,var(--ink) 55%,transparent);color:var(--ink);font:500 17px/1.4 ${h}}
 #saves[hidden]{display:none}
 #saves .sheet{box-sizing:border-box;width:100%;max-height:92dvh;overflow:auto;background:var(--paper);padding:22px max(24px,var(--edge-r)) calc(22px + var(--foot)) max(24px,var(--edge))}
