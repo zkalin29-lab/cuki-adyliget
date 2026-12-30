@@ -1,1 +1,0 @@
-import{L as o}from"./assets-B8tECFdr.js";function*k(e,{say:u,wait:l,dark:n},r=null){e.enter(),u(o("Cuki’s Christmas walk","Cuki karácsonyi sétája"),!0),yield*l(3.4);for(let i=0;r!=null&&r.asleep(i);)i+=yield;for(u(""),yield*l(.6),e.out();!e.gone;)yield;n(!0),yield*l(.55)}export{k as w};
