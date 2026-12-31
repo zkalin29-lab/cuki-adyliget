@@ -1,0 +1,1 @@
+import{L as m}from"./assets-GUM6ziC4.js";import{B as n,c as t,r as e}from"./index-DV1iL4-1.js";import{w as p}from"./wake-sPStdhU0.js";async function k(o,s){const i=n&&await t(o);return i&&s()?e(o,i,{act:(...a)=>p(i,...a),asleep:m("Shh, Cuki is asleep…","Csss, Cuki alszik…")}):null}export{k as cukiOpening};
